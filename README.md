@@ -37,7 +37,7 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 ### Languages
 <div align="center">
 
-![Python, C++, C, Java, JavaScript, PHP, SQL](https://go-skill-icons.vercel.app/api/icons?i=python,cpp,c,java,javascript,php,mysql)
+![Python, C++, C, C#, Java, JavaScript, PHP, SQL](https://go-skill-icons.vercel.app/api/icons?i=python,cpp,c,cs,java,javascript,php,mysql)
 
 </div>
 
@@ -46,12 +46,16 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 
 ![HTML5, CSS3, JavaScript, React, Qt Designer](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,react,qt)
 
+![Razor](https://img.shields.io/badge/Razor_Views-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
 </div>
 
 ### Backend & APIs
 <div align="center">
 
-![Spring Boot, PHP](https://go-skill-icons.vercel.app/api/icons?i=spring,php)
+![Spring Boot, .NET, PHP](https://go-skill-icons.vercel.app/api/icons?i=spring,dotnet,php)
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 </div>
 
@@ -82,6 +86,7 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 - **Back-end Mastery:** Polishing PHP, Java, database design, and OOP principles, upgrading to full-stack development
 - **Data Analysis and Feature Engineering:** Strengthening my data wrangling pipeline with Pandas, NumPy & visualization tools
 - **Frontend with React:** Building component-based UIs and learning state management
+  **.NET Ecosystem:** Building web apps with ASP.NET Core MVC and C# (routing, ViewModels, Razor views)
 ---
 
 
