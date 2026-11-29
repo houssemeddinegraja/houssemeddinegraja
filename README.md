@@ -46,16 +46,12 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 
 ![HTML5, CSS3, JavaScript, React, Qt Designer](https://go-skill-icons.vercel.app/api/icons?i=html,css,javascript,react,qt)
 
-![Razor](https://img.shields.io/badge/Razor_Views-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
 </div>
 
 ### Backend & APIs
 <div align="center">
 
 ![Spring Boot, .NET, PHP](https://go-skill-icons.vercel.app/api/icons?i=spring,dotnet,php)
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 </div>
 
