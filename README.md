@@ -82,7 +82,7 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 - **Back-end Mastery:** Polishing PHP, Java, database design, and OOP principles, upgrading to full-stack development
 - **Data Analysis and Feature Engineering:** Strengthening my data wrangling pipeline with Pandas, NumPy & visualization tools
 - **Frontend with React:** Building component-based UIs and learning state management
-  **.NET Ecosystem:** Building web apps with ASP.NET Core MVC and C# (routing, ViewModels, Razor views)
+- **.NET Ecosystem:** Building web apps with ASP.NET Core MVC and C# (routing, ViewModels, Razor views)
 ---
 
 
@@ -115,9 +115,4 @@ Looking even more forward to developing AI-powered Web apps in Python through Hu
 [![Email](https://go-skill-icons.vercel.app/api/icons?i=gmail)](mailto:houssemgraja70@gmail.com)
 [![GitHub](https://go-skill-icons.vercel.app/api/icons?i=github)](https://github.com/houssemeddinegraja)
 [![LinkedIn](https://go-skill-icons.vercel.app/api/icons?i=linkedin)](https://linkedin.com/in/houssem-eddine-graja-295720417)
-<p align="center">
-  <a href="https://github.com/houssemeddinegraja/houssemeddinegraja/blob/main/HoussemEddineGraja_CV.pdf">
-    <img alt="Resume" src="https://img.shields.io/badge/Resume-Download_PDF-4B32C3?style=flat-square&logo=readdotcv&logoColor=white" />
-  </a>
-</p>
 </div>
